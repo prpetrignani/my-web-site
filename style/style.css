@@ -150,6 +150,15 @@ h2, button {
     text-transform: uppercase;
 }
 
+h3 {
+    font-family: "Iosevka Charon Mono", monospace;
+    text-transform: uppercase;
+    color: #7392b7;
+    font-size: 2em;
+    text-align: center;
+    margin-top: 20px;
+}
+
 button.piu, button.invia {
     font-size: 1.3em;
     font-weight: 700;
@@ -366,9 +375,12 @@ button[type="submit"]:hover {
 .nascosto {
     display: grid;
     grid-template-rows: 0fr;
+    justify-items: center;
     opacity: 0;
+    max-width: 50vw;
     margin-top: 0;
     padding-top: 0;
+    margin: auto;
     border-top: 1px solid rgba(255, 255, 255, 0);
     transition:
         grid-template-rows 0.9s ease,
@@ -381,14 +393,20 @@ button[type="submit"]:hover {
 /* Il figlio diretto deve avere overflow: hidden per permettere lo scorrimento verticale */
 .nascosto > * {
     overflow: hidden;
+    justify-items: center;
 }
 
 .nascosto.visibile {
     grid-template-rows: 1fr;
+    justify-items: center;
     opacity: 1;
     margin-top: 15px;
     padding-top: 15px;
     border-top-color: rgba(255, 255, 255, 0.2);
+}
+
+.box-nascosto {
+    justify-items: center;
 }
 
 /* ---bottone "Scopri di più"--- */
@@ -401,6 +419,63 @@ button.piu {
     margin-top: 50px;
     padding: 10px 20px;
     border-radius: 5px;
+}
+
+/*bloccho immagini vettoriale */
+.vettoriale {
+    margin-top: 3vw;
+}
+
+.es-loghi {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+img.loghi-desktop {
+    max-width: 70%;
+    height: auto;
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+.es-immagini {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+img.esempi {
+    max-width: 22vw;
+    height: auto;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+img.loghi-mobile {
+    display: none;
+}
+
+.web {
+    max-width: 900px;
+    text-align: center;
+    margin: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#marco {
+    text-align: center;
+    font-family: "Iosevka Charon Mono", monospace;
+    margin-bottom: 25px;
+    font-size: 1.2rem;
 }
 
 /* Responsive per schermi piccoli (Smartphone/Tablet) */
