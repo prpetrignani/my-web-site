@@ -479,23 +479,31 @@ img.loghi-mobile {
 }
 
 .web {  
-    display: grid;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+    justify-content: center;
+    /*display: grid;
     grid-template-columns: repeat(3, 1fr);
-    justify-items: center;
+    grid-rows: repeat(3, 1fr);
+    justify-items: center;*/
 }
 
-#desktop {
-    grid-column-start: 1 / span 2;
-    max-width: 500px;
+.desktop {
+    max-width: 400px;
+    margin-bottom: 50px;
 }
 
-#mobile {
-    grid-column-start: 3;
-    max-width: 250px;
+.mobile {
+    max-width: 200px;
+    margin-bottom: 50px;
 }
 
 /* Responsive per schermi piccoli (Smartphone/Tablet) */
 @media (max-width: 768px) {
+    
+
     .container-graphic {
         flex-direction: column;
     }
