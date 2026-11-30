@@ -478,6 +478,22 @@ img.loghi-mobile {
     font-size: 1.2rem;
 }
 
+.web {  
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+}
+
+#desktop {
+    grid-column-start: 1 / span 2;
+    max-width: 500px;
+}
+
+#mobile {
+    grid-column-start: 3;
+    max-width: 250px;
+}
+
 /* Responsive per schermi piccoli (Smartphone/Tablet) */
 @media (max-width: 768px) {
     .container-graphic {
